@@ -1,126 +1,80 @@
+<h1 align="center">D E ✗ T E R</h1>
 
-<!--
 <p align="center">
-  <a href="https://github.com/XDOTDEX?tab=repositories"><img src="https://readme-typing-svg.herokuapp.com/?lines=Self%20Taught%20Programmer;Front%20End%20Developer;1.5%2B%20years%20of%20coding%20experience;Always%20learning%20new%20things&center=true&width=380&height=45"></a>
-</p>
-
- -->
-
-<a href="https://komarev.com/ghpvc/?username=alsiam">
-  <img align="right" src="https://komarev.com/ghpvc/?username=alsiam&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
-</a>
-
-
-[![wakatime](https://wakatime.com/badge/user/eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc.svg)](https://wakatime.com/@eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc)
-
-<!-- Intro  -->
-<h3 align="center">
-        <samp>&gt; Hey There!, I am
-                <b><a target="_blank" href="https://xdotdex.github.io/love-tree/">DEメTER</a></b>
-        </samp>
-</h3>
-
-
-<p align="center"> 
-  <samp>
-    <a href="https://www.google.com/search?q=Callmedexter4.0">「 Google Me 」</a>
-    <br>
-    「 I am a full stack web application developer from <b>Bangladesh</b> 」
-    <br>
-    <br>
-  </samp>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=8A7D5C&center=true&vCenter=true&width=560&lines=No+awakening+here.;Only+sleep+that+never+ends%2C+among+dead+stars.;No+code.+No+awakening.+Just+the+quiet+echo+of+space." alt="Typing SVG" />
 </p>
 
 <p align="center">
- <a href="https://XDOTDEX.github.io/dexter.com" target="blank">
-  <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="Dexter" />
- </a>
- <!-- <a href="https://xdotdexter.github.io/dexter.com" target="_blank">
-  <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="alsiam" />
- </a> -->
- <a href="https://img.shields.io/twitter/follow/dexterlovemumu?label=Twitter&logo=twitter&style=for-the-badge&color=blue"></a>
-  <a href="https://drive.google.com/file/d/1ChOUsm2Y7mh_5e95IS5TLw9Z6thfB3FP/view?usp=drivesdk" target="_blank">
-  <img src="https://img.shields.io/badge/Telegram-1DA1F2?style=for-the-badge&logo=telegram&logoColor=white" />
- </a>
- <a href="[https://twitter.com/xdotdexter](https://drive.google.com/file/d/1BNqK6zvGNdwCuLsUjrS89Za7vfWIr5vp/view?usp=drivesdk)" target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
- </a>
- <a href="https://instagram.com/callmedexter4.0" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="alsiam" />
- </a> 
- <a href="https://facebook.com/callmedexter4.0" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-20BEFF?&style=for-the-badge&logo=facebook&logoColor=white" alt="alsiam"  />
-  </a> 
-</p>
-<br />
-
-<!-- About Section -->
- # About me
- 
-<p>
- <img align="right" width="350" src="https://i.postimg.cc/JzsSbpTK/dexter.gif" alt="Coding gif" />
-  
- ✌️ &emsp; Enjoy to do programming and sharing knowledge.<br/><br/>
- ❤️ &emsp; Love to writing code and learning new features.<br/><br/>
- 🥺 &emsp; I'm tired of getting my hopes up for things that i know will never happen.<br/><br/>
- 📧 &emsp; Reach me anytime: mdakijislam44@gmail.com<br/><br/>
- 💬 &emsp; Ask me about anything. [here](https://XDOTDEX.github.io/dexter.com)
-
+  <i>Nah, it's over. No code. No awakening. Just the quiet echo of space.</i>
 </p>
 
-<br/>
-<br/>
-<br/>
+---
 
-## Use To Code
+### 🌌 About
 
-![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)
-![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SASS Badge](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Ant-Design](https://img.shields.io/badge/AntDesign-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-092749?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=000000)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Strapi](https://img.shields.io/badge/strapi-2E7EEA?style=for-the-badge&logo=strapi&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/-React_Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-<br/>
-## Top Open Source -
-[![iTasks](https://github-readme-stats.vercel.app/api/pin/?username=alsiam&repo=itasks&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://mdakijislam23.github.io/dexter)
-[![urFolio](https://github-readme-stats.vercel.app/api/pin/?username=alsiam&repo=urfolio&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://mdakijislam.github.io/dexter)
-[![Web Projects](https://github-readme-stats.vercel.app/api/pin/?username=alsiam&repo=web-projects&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://XDOTDEX.github.io/dexter.com)
+- Building small games, mods and automatic systems — from home, on my own terms
+- Creator of **Bed Bounce** — a silly little game that escaped a viral video
+- Into Android modding, agents, and on-chain experiments
+- Currently learning **Python** and **C++**
 
+### 🛠️ Things I Use
 
-<p align="left">
-  <a href="https://github.com/XDOTDEX?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
-</p>
-<br/>
-<hr/>
-<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### 📂 Projects
+
 <p align="center">
-  <a href="https://XDOTDEX.github.io/dexter.com">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=xdotdex%20&theme=radical&exclude_days=Fri&card_width=600" alt=""/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=love-tree%20%E2%80%94%20an%20interactive%20love%20tree%2C%20in%20JavaScript;Fuckgames%20%E2%80%94%20Bed%20Bounce%3A%20web%20%2B%20Telegram%20bot%20%2B%20Python;Dexter-Mod%20%E2%80%94%20my%20own%20Android%20mod%20patches;MarketPulse-Agent%20%E2%80%94%20AI%20agent%20for%20live%20market%20signals;Tggamesx%20%E2%80%94%20Telegram%20games;Game%20%E2%80%94%20Particles%2C%20a%20game%20of%20speed%20and%20accuracy;X-revance%20%E2%80%94%20ReVanced%20patch%20scripts;VMware-workstation%20%E2%80%94%20VMware%20setup%20notes;xdotsite%20%E2%80%94%20my%20personal%20website;dexter.com%20%E2%80%94%20I%20will%20love%20you%20as%20long%20as%20I%20breathe;ifyoucan%20%E2%80%94%20a%20tiny%20HTML%20experiment;0.9.1%20%E2%80%94%20an%20HTML%20mini%20project;dex.me%20%E2%80%94%20personal%20page;Windows-activate%20%E2%80%94%20Windows%20activation%20guide;Windows-tips%20%E2%80%94%20Windows%20tips%20%26%20tricks" alt="Projects" />
 </p>
-<p align="center">
-  <a href="https://github.com/XDOTDEX">
-    <img src="https://i.postimg.cc/bNNQcqn3/7.gif" alt="Md Akij Islam GitHub Contribution"/>
-  </a>
-</p>
-<a> 
-    <a href="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"><img alt="Dexter Github Stats" src="https://github-readme-stats.vercel.app/api?username=XDOTDEX" height="192px" width="49.5%"/></a>
-  <a href="https://XDOTDEX.github.io/dexter.com"><img alt="Dexter Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=alsiam&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
 
-![Dexter' Graph](https://github-readme-activity-graph.vercel.app/graph?username=XDOTDEX&custom_title=DEXTER%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+- 🌳 **[love-tree](https://github.com/XDOTDEX/love-tree)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=333&height=32&repeat=false&lines=interactive%20love%20tree%2C%20in%20JavaScript" alt="interactive love tree, in JavaScript" />
+- 🛏️ **[Fuckgames](https://github.com/XDOTDEX/Fuckgames)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=264&height=32&repeat=false&lines=Bed%20Bounce%3A%20web%2C%20bot%2C%20Python" alt="Bed Bounce: web, bot, Python" />
+- 🛠️ **[Dexter-Mod](https://github.com/XDOTDEX/Dexter-Mod)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=247&height=32&repeat=false&lines=my%20own%20Android%20mod%20patches" alt="my own Android mod patches" />
+- 📈 **[MarketPulse-Agent](https://github.com/XDOTDEX/MarketPulse-Agent)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=299&height=32&repeat=false&lines=AI%20agent%20for%20live%20market%20signals" alt="AI agent for live market signals" />
+- 🎲 **[Tggamesx](https://github.com/XDOTDEX/Tggamesx)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=144&height=32&repeat=false&lines=Telegram%20games" alt="Telegram games" />
+- 🎯 **[Game](https://github.com/XDOTDEX/Game)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=359&height=32&repeat=false&lines=Particles%2C%20a%20game%20of%20speed%20and%20accuracy" alt="Particles, a game of speed and accuracy" />
+- 🔧 **[X-revance](https://github.com/XDOTDEX/X-revance)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=213&height=32&repeat=false&lines=ReVanced%20patch%20scripts" alt="ReVanced patch scripts" />
+- 💻 **[VMware-workstation](https://github.com/XDOTDEX/VMware-workstation)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=178&height=32&repeat=false&lines=VMware%20setup%20notes" alt="VMware setup notes" />
+- 🌐 **[xdotsite](https://github.com/XDOTDEX/xdotsite)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=187&height=32&repeat=false&lines=my%20personal%20website" alt="my personal website" />
+- 💌 **[dexter.com](https://github.com/XDOTDEX/dexter.com)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=333&height=32&repeat=false&lines=I%20will%20love%20you%20as%20long%20as%20I%20breathe" alt="I will love you as long as I breathe" />
+- ✨ **[ifyoucan](https://github.com/XDOTDEX/ifyoucan)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=213&height=32&repeat=false&lines=a%20tiny%20HTML%20experiment" alt="a tiny HTML experiment" />
+- 🧩 **[0.9.1](https://github.com/XDOTDEX/0.9.1)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=196&height=32&repeat=false&lines=an%20HTML%20mini%20project" alt="an HTML mini project" />
+- 🔗 **[dex.me](https://github.com/XDOTDEX/dex.me)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=135&height=32&repeat=false&lines=personal%20page" alt="personal page" />
+- 🪟 **[Windows-activate](https://github.com/XDOTDEX/Windows-activate)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=230&height=32&repeat=false&lines=Windows%20activation%20guide" alt="Windows activation guide" />
+- 💡 **[Windows-tips](https://github.com/XDOTDEX/Windows-tips)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=204&height=32&repeat=false&lines=Windows%20tips%20%26%20tricks" alt="Windows tips & tricks" />
+
+### 🎮 Featured
+
+**🛏️ Bed Bounce** — catch the falling guys, don't let them SPLAT
+
+[![Play](https://img.shields.io/badge/PLAY%20THE%20GAME-Click%20Here-brightgreen?style=for-the-badge)](https://xdotdex.github.io/Fuckgames/)
+[![Bot](https://img.shields.io/badge/TELEGRAM%20BOT-@BedBouncebot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BedBouncebot)
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=XDOTDEX&show_icons=true&theme=radical&count_private=true" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=XDOTDEX&theme=radical" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XDOTDEX&layout=compact&theme=radical" alt="Top languages" />
+</p>
+
+### 📫 Reach Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-@callmedexter4.0-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/callmedexter4.0)
+[![Telegram](https://img.shields.io/badge/Telegram-@xdotdexter-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
+
+<p align="center"><i>🃏 among dead stars 🎴</i></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=XDOTDEX&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
