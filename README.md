@@ -16,6 +16,7 @@
 - Creator of **Bed Bounce** — a silly little game that escaped a viral video
 - Into Android modding, agents, and on-chain experiments
 - Currently learning **Python** and **C++**
+- Creator of **Alert Bot**, **Gmail Bot** & **Downloader Bot** — my Telegram bots, running 24/7
 
 ### 🛠️ Things I Use
 
@@ -24,6 +25,27 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### 🤖 My Telegram Bots
+
+I build Telegram bots that run 24/7. Use them free — Premium unlocks more.
+
+**🚨 Alert Bot** — red-packet, free-mint & friend-online alerts. Track your own channels, groups & keywords, set custom alarms, refer & earn $XOX. Free plan + Premium (100 Stars / 3 months).
+
+[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@XMoonalert_bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/XMoonalert_bot)
+
+*(Members only — join [@btcmoonx](https://t.me/btcmoonx) first.)*
+
+**📧 Gmail Bot** — many Gmail accounts in one bot: new-mail alerts, verification codes tap-to-copy, reply / archive / trash without leaving Telegram. Free: 3 accounts · Premium: up to unlimited.
+
+[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@xgmail_github_bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xgmail_github_bot)
+[![Details](https://img.shields.io/badge/DETAILS-xgmail--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/xgmail-bot)
+
+**⬇️ Downloader Bot** — send a link, get the file: YouTube (up to 1080p + MP3), Instagram, X, Facebook, Spotify (MP3) and 1,000+ more sites. Friend online tracking built in. Free daily limits · Premium unlimited.
+
+[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@AnythingxDownloaderbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnythingxDownloaderbot)
+
+**🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram: [@xdotdexter](https://t.me/xdotdexter)
 
 ### 📂 Projects
 
