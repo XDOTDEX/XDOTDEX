@@ -15,6 +15,7 @@
 - Building small games, mods and automatic systems — from home, on my own terms
 - Currently learning **Python** and **C++**
 - Creator of **Alert Bot**, **Gmail Bot** & **Downloader Bot** — my Telegram bots, running 24/7
+- GitHub projects: **love-tree** · **Fuckgames** (Bed Bounce) · **Dexter-Mod** · **MarketPulse-Agent** · **Tggamesx** & more below
 
 ### 🛠️ Things I Use
 
