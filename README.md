@@ -13,8 +13,6 @@
 ### 🌌 About
 
 - Building small games, mods and automatic systems — from home, on my own terms
-- Creator of **Bed Bounce** — a silly little game that escaped a viral video
-- Into Android modding, agents, and on-chain experiments
 - Currently learning **Python** and **C++**
 - Creator of **Alert Bot**, **Gmail Bot** & **Downloader Bot** — my Telegram bots, running 24/7
 
@@ -30,22 +28,27 @@
 
 I build Telegram bots that run 24/7. Use them free — Premium unlocks more.
 
-**🚨 Alert Bot** — red-packet, free-mint & friend-online alerts. Track your own channels, groups & keywords, set custom alarms, refer & earn $XOX. Free plan + Premium (100 Stars / 3 months).
+**🚨 Alert Bot** — red-packet, free-mint & friend-online alerts. Track your own channels, groups & keywords, set custom alarms, refer & earn $XOX.
+Free: 10 channels · 5 groups · 30 keywords · 5 tracked friends · 20 alarms. Premium (100 Stars / 3 months): 100 channels & groups · unlimited keywords · 40 tracked friends · 999 alarms.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@XMoonalert_bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/XMoonalert_bot)
 
 *(Members only — join [@btcmoonx](https://t.me/btcmoonx) first.)*
 
-**📧 Gmail Bot** — many Gmail accounts in one bot: new-mail alerts, verification codes tap-to-copy, reply / archive / trash without leaving Telegram. Free: 3 accounts · Premium: up to unlimited.
+**📧 Gmail Bot** — many Gmail accounts in one bot: new-mail alerts, verification codes tap-to-copy, reply / archive / trash without leaving Telegram.
+Free: 3 Gmail accounts. Premium 1 (100 Stars / 2 months): 20 accounts. Premium 2 (500 Stars / 6 months): unlimited. Telegram Premium users get a free boost.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@xgmail_github_bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xgmail_github_bot)
 [![Details](https://img.shields.io/badge/DETAILS-xgmail--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/xgmail-bot)
 
-**⬇️ Downloader Bot** — send a link, get the file: YouTube (up to 1080p + MP3), Instagram, X, Facebook, Spotify (MP3) and 1,000+ more sites. Friend online tracking built in. Free daily limits · Premium unlimited.
+**⬇️ Downloader Bot** — send a link, get the file: YouTube (up to 1080p + MP3), Instagram, X, Facebook, Spotify (MP3) and 1,000+ more sites. Friend online tracking built in.
+Free: daily limit per platform (YouTube 15 · Instagram 10 · X 10 · Facebook 10 · Spotify 10). Premium (100 Stars / 3 months): unlimited.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@AnythingxDownloaderbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnythingxDownloaderbot)
 
-**🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram: [@xdotdexter](https://t.me/xdotdexter)
+**🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram:
+
+[![Contact me](https://img.shields.io/badge/CONTACT%20ME-@xdotdexter-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
 
 ### 📂 Projects
 
@@ -94,6 +97,12 @@ I build Telegram bots that run 24/7. Use them free — Premium unlocks more.
 
 [![Instagram](https://img.shields.io/badge/Instagram-@callmedexter4.0-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/callmedexter4.0)
 [![Telegram](https://img.shields.io/badge/Telegram-@xdotdexter-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
+
+---
+
+**🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram.
+
+[![Contact me](https://img.shields.io/badge/CONTACT%20ME-@xdotdexter-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
 
 <p align="center"><i>🃏 among dead stars 🎴</i></p>
 
