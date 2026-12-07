@@ -38,6 +38,7 @@ I build Telegram bots & services that run 24/7. Use them free — Premium unlock
 Free: 15 wallets on any chain. Premium (100 Stars / 1 month): unlimited tracking.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@CryptoTrackXBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CryptoTrackXBot)
+[![Details](https://img.shields.io/badge/DETAILS-dexter--cryptotrack--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/dexter-cryptotrack-bot)
 
 **📣 AutoPost Pro** — scheduled auto-posts to your Telegram groups & DMs, sent from your own Telegram accounts: text, photo, video, forwards + link buttons, multi-account sending.
 Free: 3 accounts · 10 groups/post · 5 active schedules. Premium (100 Stars / 3 months): 15 accounts · 100 groups/post · 100 active schedules · all post types.
