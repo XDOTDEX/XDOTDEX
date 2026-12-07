@@ -34,6 +34,22 @@ I build Telegram bots & services that run 24/7. Use them free — Premium unlock
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@SafeDealEscrow1Bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SafeDealEscrow1Bot)
 [![Details](https://img.shields.io/badge/DETAILS-telegram--escrow--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/telegram-escrow-bot)
 
+**👀 Dexter CryptoTrack** — track any wallet in near real time: every token transfer with its USD value, ⚠️ scam tags on suspicious tokens, price alerts, NFT tracking & top-holder risk checks.
+Free: 15 wallets on any chain. Premium (100 Stars / 1 month): unlimited tracking.
+
+[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@CryptoTrackXBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CryptoTrackXBot)
+
+**📣 AutoPost Pro** — scheduled auto-posts to your Telegram groups & DMs, sent from your own Telegram accounts: text, photo, video, forwards + link buttons, multi-account sending.
+Free: 3 accounts · 10 groups/post · 5 active schedules. Premium (100 Stars / 3 months): 15 accounts · 100 groups/post · 100 active schedules · all post types.
+
+[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@autopostxapp-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/autopostxapp)
+[![Details](https://img.shields.io/badge/DETAILS-autopost--pro--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/autopost-pro-bot)
+
+**⬇️ Downloader Bot** — send a link, get the file: YouTube (up to 1080p + MP3), Instagram, X, Facebook, Spotify (MP3) and 1,000+ more sites. Friend online tracking built in.
+Free: daily limit per platform (YouTube 15 · Instagram 10 · X 10 · Facebook 10 · Spotify 10). Premium (100 Stars / 3 months): unlimited.
+
+[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@AnythingxDownloaderbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnythingxDownloaderbot)
+
 **🚨 Alert Bot** — red-packet, free-mint & friend-online alerts. Track your own channels, groups & keywords, set custom alarms, refer & earn $XOX.
 Free: 10 channels · 5 groups · 30 keywords · 5 tracked friends · 20 alarms. Premium (100 Stars / 3 months): 100 channels & groups · unlimited keywords · 40 tracked friends · 999 alarms.
 
@@ -47,26 +63,10 @@ Free: 3 Gmail accounts. Premium 1 (100 Stars / 2 months): 20 accounts. Premium 2
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@xgmail_github_bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xgmail_github_bot)
 [![Details](https://img.shields.io/badge/DETAILS-xgmail--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/xgmail-bot)
 
-**⬇️ Downloader Bot** — send a link, get the file: YouTube (up to 1080p + MP3), Instagram, X, Facebook, Spotify (MP3) and 1,000+ more sites. Friend online tracking built in.
-Free: daily limit per platform (YouTube 15 · Instagram 10 · X 10 · Facebook 10 · Spotify 10). Premium (100 Stars / 3 months): unlimited.
-
-[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@AnythingxDownloaderbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnythingxDownloaderbot)
-
 **🎯 Crypto Hunt** — track wallets & hunt crypto events from one bot: wallet alerts, event tracking and a full mini app — everything works by tapping, no commands to type.
 Premium (100 Stars / 3 months) unlocks more.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@Cryptohuntxbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Cryptohuntxbot)
-
-**📣 AutoPost Pro** — scheduled auto-posts to your Telegram groups & DMs, sent from your own Telegram accounts: text, photo, video, forwards + link buttons, multi-account sending.
-Free: 3 accounts · 10 groups/post · 5 active schedules. Premium (100 Stars / 3 months): 15 accounts · 100 groups/post · 100 active schedules · all post types.
-
-[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@autopostxapp-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/autopostxapp)
-[![Details](https://img.shields.io/badge/DETAILS-autopost--pro--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/autopost-pro-bot)
-
-**👀 Dexter CryptoTrack** — track any wallet in near real time: every token transfer with its USD value, ⚠️ scam tags on suspicious tokens, price alerts, NFT tracking & top-holder risk checks.
-Free: 15 wallets on any chain. Premium (100 Stars / 1 month): unlimited tracking.
-
-[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@CryptoTrackXBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CryptoTrackXBot)
 
 **🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram:
 
