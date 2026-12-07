@@ -50,11 +50,13 @@ Free: 3 accounts · 10 groups/post · 5 active schedules. Premium (100 Stars / 3
 Free: daily limit per platform (YouTube 15 · Instagram 10 · X 10 · Facebook 10 · Spotify 10). Premium (100 Stars / 3 months): unlimited.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@AnythingxDownloaderbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnythingxDownloaderbot)
+[![Details](https://img.shields.io/badge/DETAILS-anything--downloader--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/anything-downloader-bot)
 
 **🚨 Alert Bot** — red-packet, free-mint & friend-online alerts. Track your own channels, groups & keywords, set custom alarms, refer & earn $XOX.
 Free: 10 channels · 5 groups · 30 keywords · 5 tracked friends · 20 alarms. Premium (100 Stars / 3 months): 100 channels & groups · unlimited keywords · 40 tracked friends · 999 alarms.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@XMoonalert_bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/XMoonalert_bot)
+[![Details](https://img.shields.io/badge/DETAILS-xmoon--alert--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/xmoon-alert-bot)
 
 *(Members only — join [@DexterBotsHub](https://t.me/DexterBotsHub) first.)*
 
@@ -68,6 +70,7 @@ Free: 3 Gmail accounts. Premium 1 (100 Stars / 2 months): 20 accounts. Premium 2
 Premium (100 Stars / 3 months) unlocks more.
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@Cryptohuntxbot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Cryptohuntxbot)
+[![Details](https://img.shields.io/badge/DETAILS-crypto--hunt--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/crypto-hunt-bot)
 
 **🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram:
 
