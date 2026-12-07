@@ -68,10 +68,6 @@ Free: 15 wallets on any chain. Premium (100 Stars / 1 month): unlimited tracking
 
 [![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@CryptoTrackXBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/CryptoTrackXBot)
 
-**💬 Dexter AutoReply** — your secretary bot: auto-replies in private chats when you're busy, so nobody waits unanswered. Groups are never touched.
-
-[![Use the bot](https://img.shields.io/badge/USE%20THE%20BOT-@DexterAutoReplyBot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DexterAutoReplyBot)
-
 **🤝 Want a bot like these built for you?** Use the bots above — or contact me on Telegram:
 
 [![Contact me](https://img.shields.io/badge/CONTACT%20ME-@xdotdexter-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xdotdexter)
