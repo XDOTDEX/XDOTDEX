@@ -28,7 +28,12 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+### 📱 My First Android App
 
+**🌐 [DexBrowser](https://github.com/XDOTDEX/dex-browser)** — my first Android app: a fast & light browser, only ~270 KB. Unlimited profiles, private, no tracking, no bloat — just the web, beautifully fast. 🚀
+
+[![Website & Download](https://img.shields.io/badge/WEBSITE%20%26DOWNLOAD-dexterbots.eu.cc-ff3c8c?style=for-the-badge)](https://dexterbots.eu.cc/dex-browser/)
+[![GitHub](https://img.shields.io/badge/GITHUB-dex--browser-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XDOTDEX/dex-browser)
 ### 🤖 My Telegram Bots
 
 I build Telegram bots & services that run 24/7. Use them free — Premium unlocks more.
