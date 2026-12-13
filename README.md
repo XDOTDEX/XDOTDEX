@@ -9,13 +9,17 @@
 </p>
 
 ---
+<p align="center">
+    <img src="https://dexterbots.eu.cc/files/motto.svg" width="520" alt="Built alone. Rising daily. · No job. Just systems. · Small start. Orbit dreams. · They doubted. I built." />
+</p>
 
 ### 🌌 About
 
 - Building small games, mods and automatic systems — from home, on my own terms
 - Currently learning **Python** and **C++**
 - Creator of **SafeDeal Escrow**, **Alert Bot**, **Gmail Bot**, **Downloader Bot**, **AutoPost Pro** & more — my Telegram bots & services, running 24/7
-- GitHub projects: **love-tree** · **telegram-escrow-bot** · **Fuckgames** (Bed Bounce) · **Dexter-Mod** · **MarketPulse-Agent** · **Tggamesx** & more below
+-  Now also developing **Android apps** — starting with **[DexBrowser](https://github.com/XDOTDEX/dex-browser)**, my fast & light browser app
+- GitHub projects: **dex-browser** · **love-tree** · **telegram-escrow-bot** · **Fuckgames** (Bed Bounce) · **Dexter-Mod** · **MarketPulse-Agent** · **Tggamesx** & more below
 
 ### 🛠️ Things I Use
 
@@ -97,6 +101,7 @@ Premium (100 Stars / 3 months) unlocks more.
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=900&color=7AA2F7&center=true&vCenter=true&width=720&lines=love-tree%20%E2%80%94%20an%20interactive%20love%20tree%2C%20in%20JavaScript;telegram-escrow-bot%20%E2%80%94%20fully%20automated%20Telegram%20escrow%20bot;autopost-pro-bot%20%E2%80%94%20scheduled%20auto-posts%20to%20Telegram%20groups%20%26%20DMs;crypto-crash-runner%20%E2%80%94%2011-stage%20crypto%20crash%20runner%20game;Fuckgames%20%E2%80%94%20Bed%20Bounce%3A%20web%20%2B%20Telegram%20bot%20%2B%20Python;Dexter-Mod%20%E2%80%94%20my%20own%20Android%20mod%20patches;MarketPulse-Agent%20%E2%80%94%20AI%20agent%20for%20live%20market%20signals;Tggamesx%20%E2%80%94%20Telegram%20games;Game%20%E2%80%94%20Particles%2C%20a%20game%20of%20speed%20and%20accuracy;X-revance%20%E2%80%94%20ReVanced%20patch%20scripts;VMware-workstation%20%E2%80%94%20VMware%20setup%20notes;xdotsite%20%E2%80%94%20my%20personal%20website;dexter.com%20%E2%80%94%20I%20will%20love%20you%20as%20long%20as%20I%20breathe;ifyoucan%20%E2%80%94%20a%20tiny%20HTML%20experiment;0.9.1%20%E2%80%94%20an%20HTML%20mini%20project;dex.me%20%E2%80%94%20personal%20page;Windows-activate%20%E2%80%94%20Windows%20activation%20guide;Windows-tips%20%E2%80%94%20Windows%20tips%20%26%20tricks" alt="Projects" />
 </p>
+- 🌐 **[dex-browser](https://github.com/XDOTDEX/dex-browser)** — DexBrowser: fast & light Android browser, only ~270 KB, unlimited profiles, private, no tracking. 👉 [Website & download](https://dexterbots.eu.cc/dex-browser/)
 
 - 🌳 **[love-tree](https://github.com/XDOTDEX/love-tree)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=333&height=32&repeat=false&lines=interactive%20love%20tree%2C%20in%20JavaScript" alt="interactive love tree, in JavaScript" />
 - 🤝 **[telegram-escrow-bot](https://github.com/XDOTDEX/telegram-escrow-bot)** — <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=600&color=7AA2F7&center=false&vCenter=true&width=325&height=32&repeat=false&lines=fully%20automated%20Telegram%20escrow%20bot" alt="fully automated Telegram escrow bot" />
